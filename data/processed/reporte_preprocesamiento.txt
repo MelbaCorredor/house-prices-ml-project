@@ -1,0 +1,29 @@
+Datos de entrada: train (1460, 81), test (1459, 80)
+
+1. LIMPIEZA DE DATOS
+   - Filas duplicadas: 0 en train, 0 en test (se eliminan las de train).
+   - MSSubClass se convierte a texto (es una categoría codificada con números).
+   - test: GarageYrBlt posterior a la venta en Id [2593]; se reemplaza por YearRemodAdd.
+   - Atípicos (GrLivArea > 4000 pies² y SalePrice < 300.000): 2 filas eliminadas de train, Id [524, 1299].
+   - Variables casi constantes (≥ 99.9% con el mismo valor) eliminadas: ['Utilities'].
+
+2. MANEJO DE VALORES FALTANTES
+   - Faltantes antes: 7822 celdas en train, 7876 en test.
+   - NA = 'no tiene' -> 'Ninguno' en 15 categóricas (incluye MasVnrType, que pandas lee como nulo cuando dice 'None').
+   - NA = 'no tiene' -> 0 en 9 numéricas de sótano, garaje y enchape.
+   - GarageYrBlt vacío (sin garaje) -> YearBuilt.
+   - LotFrontage -> mediana del barrio (Neighborhood) calculada en train.
+   - Imputación con mediana/moda de train: ['MSZoning=RL', 'Exterior1st=VinylSd', 'Exterior2nd=VinylSd', 'Electrical=SBrkr', 'KitchenQual=TA', 'Functional=Typ', 'SaleType=WD'].
+   - Faltantes después: 0 en train, 0 en test.
+
+3. TRANSFORMACIÓN DE DATOS
+   - SalePrice -> log(1 + SalePrice). Asimetría: 1.88 -> 0.12.
+   - Codificación ordinal (0 = no tiene / peor ... mayor = mejor) en 19 variables.
+   - Nuevas variables: TotalSF, TotalBaths, TotalPorchSF, HouseAge, YearsSinceRemod, IsRemodeled, IsNew, HasGarage, HasBsmt, Has2ndFloor, HasPool, HasFireplace.
+   - MoSold y YrSold pasan a categóricas.
+   - log(1 + x) en 21 numéricas con |asimetría| > 0.75: ['LotFrontage', 'LotArea', 'MasVnrArea', 'BsmtFinSF1', 'BsmtFinSF2', 'BsmtUnfSF', '1stFlrSF', '2ndFlrSF', 'LowQualFinSF', 'GrLivArea', 'BsmtHalfBath', 'KitchenAbvGr', 'WoodDeckSF', 'OpenPorchSF', 'EnclosedPorch', '3SsnPorch', 'ScreenPorch', 'PoolArea', 'MiscVal', 'TotalSF', 'TotalPorchSF'].
+   - One-hot encoding de 26 categóricas nominales: ['MSSubClass', 'MSZoning', 'Street', 'Alley', 'LandContour', 'LotConfig', 'Neighborhood', 'Condition1', 'Condition2', 'BldgType', 'HouseStyle', 'RoofStyle', 'RoofMatl', 'Exterior1st', 'Exterior2nd', 'MasVnrType', 'Foundation', 'Heating', 'Electrical', 'GarageType', 'Fence', 'MiscFeature', 'MoSold', 'YrSold', 'SaleType', 'SaleCondition']. Las categorías que solo aparecen en test se descartan.
+   - Resultado: 267 variables predictoras.
+
+Datos de salida: train (1458, 269), test (1459, 268) (train incluye Id y SalePrice_log; test incluye Id).
+Archivos guardados en D:\MECS Projects\diplomado\house-prices-ml-project\data\processed
