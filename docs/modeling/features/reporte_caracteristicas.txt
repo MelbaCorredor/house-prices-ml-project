@@ -1,0 +1,23 @@
+Entrada: 267 variables predictoras, 1458 viviendas en train, 1459 en test.
+
+1. NUEVAS CARACTERÍSTICAS: Qual_x_Cond, ExterQual_x_KitchenQual, Qual_x_GarageCars, Qual_x_Age (4 interacciones de la calidad).
+
+2. FILTRO DE VARIABLES (sin usar el precio)
+   - Constantes: 0
+   - Binarias con menos de 10 casos de algún valor: 55
+   - Casi duplicadas (|r| > 0.95): 14
+   - Total eliminadas: 69
+
+Resultado: 202 características finales.
+
+3. RANKING SUPERVISADO (informativo, no elimina variables). Top 10 por información mutua:
+   - TotalSF: IM = 0.681, r = 0.818
+   - Qual_x_GarageCars: IM = 0.625, r = 0.818
+   - OverallQual: IM = 0.572, r = 0.821
+   - GrLivArea: IM = 0.483, r = 0.737
+   - Qual_x_Cond: IM = 0.443, r = 0.608
+   - Qual_x_Age: IM = 0.427, r = 0.487
+   - ExterQual_x_KitchenQual: IM = 0.414, r = 0.731
+   - GarageCars: IM = 0.370, r = 0.681
+   - GarageArea: IM = 0.365, r = 0.656
+   - TotalBsmtSF: IM = 0.365, r = 0.648

@@ -1,0 +1,46 @@
+{
+  "Ridge": {
+    "alpha": 11.787686347935873
+  },
+  "Lasso": {
+    "alpha": 0.0005925530975545674
+  },
+  "ElasticNet": {
+    "alpha": 0.0007196856730011522,
+    "l1_ratio": 0.7
+  },
+  "SVR": {
+    "C": 50,
+    "epsilon": 0.03,
+    "gamma": 0.0005
+  },
+  "Random Forest": {
+    "max_features": 0.33,
+    "min_samples_leaf": 1
+  },
+  "Gradient Boosting": {
+    "learning_rate": 0.02,
+    "max_depth": 3,
+    "max_features": "sqrt",
+    "n_estimators": 2000
+  },
+  "XGBoost": {
+    "learning_rate": 0.01,
+    "max_depth": 3,
+    "n_estimators": 3000
+  },
+  "LightGBM": {
+    "learning_rate": 0.01,
+    "min_child_samples": 10,
+    "n_estimators": 2500,
+    "num_leaves": 12
+  },
+  "Ensamble (SVR + Gradient Boosting + Lasso)": {
+    "modelos": [
+      "SVR",
+      "Gradient Boosting",
+      "Lasso"
+    ],
+    "ponderacion": "promedio simple"
+  }
+}
