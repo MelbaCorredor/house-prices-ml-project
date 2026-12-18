@@ -1,0 +1,16 @@
+{
+  "modelo_final": "Ensamble (SVR + Gradient Boosting + Lasso)",
+  "metricas_holdout": {
+    "RMSE_log": 0.10601253181419437,
+    "R2_log": 0.9333319137465138,
+    "MAE_USD": 12246.155738723624,
+    "RMSE_USD": 17301.02211121219,
+    "MAPE": 0.07479075033555052
+  },
+  "rmse_log_cv": 0.10510107430428021,
+  "cumple_criterios": true,
+  "n_caracteristicas": 202,
+  "n_desarrollo": 1166,
+  "n_holdout": 292,
+  "minutos": 5.1
+}

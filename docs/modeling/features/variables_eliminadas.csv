@@ -1,0 +1,70 @@
+variable,motivo
+HasPool,binaria con 6 casos
+MSSubClass_40,binaria con 4 casos
+Street_Grvl,binaria con 6 casos
+Street_Pave,binaria con 6 casos
+LotConfig_FR3,binaria con 4 casos
+Neighborhood_Blueste,binaria con 2 casos
+Neighborhood_NPkVill,binaria con 9 casos
+Condition1_PosA,binaria con 8 casos
+Condition1_RRNe,binaria con 2 casos
+Condition1_RRNn,binaria con 5 casos
+Condition2_Artery,binaria con 2 casos
+Condition2_Feedr,binaria con 6 casos
+Condition2_PosA,binaria con 1 casos
+Condition2_PosN,binaria con 1 casos
+Condition2_RRAe,binaria con 1 casos
+Condition2_RRAn,binaria con 1 casos
+Condition2_RRNn,binaria con 2 casos
+HouseStyle_2.5Fin,binaria con 8 casos
+RoofStyle_Mansard,binaria con 7 casos
+RoofStyle_Shed,binaria con 2 casos
+RoofMatl_Membran,binaria con 1 casos
+RoofMatl_Metal,binaria con 1 casos
+RoofMatl_Roll,binaria con 1 casos
+RoofMatl_WdShake,binaria con 5 casos
+RoofMatl_WdShngl,binaria con 6 casos
+Exterior1st_AsphShn,binaria con 1 casos
+Exterior1st_BrkComm,binaria con 2 casos
+Exterior1st_CBlock,binaria con 1 casos
+Exterior1st_ImStucc,binaria con 1 casos
+Exterior1st_Stone,binaria con 2 casos
+Exterior2nd_AsphShn,binaria con 3 casos
+Exterior2nd_Brk Cmn,binaria con 7 casos
+Exterior2nd_CBlock,binaria con 1 casos
+Exterior2nd_Other,binaria con 1 casos
+Exterior2nd_Stone,binaria con 5 casos
+Foundation_Stone,binaria con 6 casos
+Foundation_Wood,binaria con 3 casos
+Heating_Floor,binaria con 1 casos
+Heating_Grav,binaria con 7 casos
+Heating_OthW,binaria con 2 casos
+Heating_Wall,binaria con 4 casos
+Electrical_FuseP,binaria con 3 casos
+Electrical_Mix,binaria con 1 casos
+GarageType_2Types,binaria con 6 casos
+GarageType_CarPort,binaria con 9 casos
+MiscFeature_Gar2,binaria con 2 casos
+MiscFeature_Othr,binaria con 2 casos
+MiscFeature_TenC,binaria con 1 casos
+SaleType_CWD,binaria con 4 casos
+SaleType_Con,binaria con 2 casos
+SaleType_ConLD,binaria con 9 casos
+SaleType_ConLI,binaria con 5 casos
+SaleType_ConLw,binaria con 5 casos
+SaleType_Oth,binaria con 3 casos
+SaleCondition_AdjLand,binaria con 4 casos
+GarageCond,duplica a GarageQual (r = 0.96)
+HouseAge,duplica a YearBuilt (r = 1.00)
+YearsSinceRemod,duplica a YearRemodAdd (r = 1.00)
+Has2ndFloor,duplica a 2ndFlrSF (r = 1.00)
+HasFireplace,duplica a FireplaceQu (r = 0.95)
+BldgType_2fmCon,duplica a MSSubClass_190 (r = 0.98)
+BldgType_Duplex,duplica a MSSubClass_90 (r = 1.00)
+Exterior2nd_CmentBd,duplica a Exterior1st_CemntBd (r = 0.97)
+Exterior2nd_MetalSd,duplica a Exterior1st_MetalSd (r = 0.97)
+Exterior2nd_VinylSd,duplica a Exterior1st_VinylSd (r = 0.98)
+MasVnrType_Ninguno,duplica a MasVnrArea (r = 0.97)
+GarageType_Ninguno,duplica a HasGarage (r = 1.00)
+MiscFeature_Ninguno,duplica a MiscVal (r = 0.97)
+SaleCondition_Partial,duplica a SaleType_New (r = 0.99)

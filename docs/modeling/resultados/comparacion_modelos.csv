@@ -1,0 +1,12 @@
+modelo,tipo,RMSE_log_CV_media,RMSE_log_CV_desv,segundos,RMSE_log_holdout,R2_log_holdout,MAE_USD_holdout,RMSE_USD_holdout,MAPE_holdout,final
+Ensamble (SVR + Gradient Boosting + Lasso),ensamble,0.1051,0.0094,0,0.106,0.9333,12246.1557,17301.0221,0.0748,True
+SVR,candidato,0.107,0.0084,28,0.1142,0.9226,12897.891,18408.5892,0.0798,False
+Gradient Boosting,candidato,0.1088,0.0107,96,0.1051,0.9344,12643.7382,17383.6964,0.0758,False
+XGBoost,candidato,0.1109,0.0108,40,0.1084,0.9303,13336.789,18178.7949,0.0795,False
+Lasso,candidato,0.1117,0.0086,2,0.1106,0.9274,13660.6694,18707.528,0.0811,False
+ElasticNet,candidato,0.1117,0.0089,7,0.1106,0.9275,13657.1652,18708.3033,0.0811,False
+Ridge,candidato,0.1125,0.0089,1,0.1144,0.9223,13753.259,19088.5154,0.0825,False
+LightGBM,candidato,0.1134,0.0105,19,0.1186,0.9166,13758.0916,18798.2901,0.0838,False
+Regresión lineal,línea base,0.1195,0.0121,0,0.1141,0.9228,13936.567,19191.0684,0.0837,False
+Random Forest,candidato,0.1269,0.0124,48,0.1337,0.894,15147.9746,21416.2097,0.0943,False
+Mediana (Dummy),línea base,0.3972,0.0288,0,0.4117,-0.0052,57100.2258,76741.6977,0.3403,False
